@@ -1,0 +1,36 @@
+#main-container {
+    height: 500px;
+    width: 300px;
+    border: 2px solid black;
+}
+
+#display-container {
+    border: 3px solid black;
+    height: 60px;
+    width: auto;
+    margin: 20px;
+    text-align: right;
+    font-size: 2rem;
+}
+
+#button-container {
+    display: flex;
+    flex-direction: column;
+    gap: 3px;
+    height: auto;
+    width: auto;
+    margin: 20px;
+}
+
+.row {
+    display: flex;
+    gap: 4px;
+}
+
+.row button {
+    display: flex;
+    flex: 1;
+    padding: 17px;
+    justify-content: center;
+    font-size: 1.5rem;
+}
